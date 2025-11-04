@@ -2,7 +2,7 @@ import axios from "axios";
 import { Platform } from "react-native";
 import { storage } from "./storage";
 
-const LAN = "192.168.21.48";
+const LAN = "192.168.160.126";
 const NEXT_PORT = 3000;
 
 export const API_BASE =

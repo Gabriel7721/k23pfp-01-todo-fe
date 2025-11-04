@@ -21,7 +21,7 @@ export default function TodoRow({
     <View style={s.card}>
       <View style={{ flex: 1 }}>
         <Text>
-          {item.done ? "X" : " "} {item.title}
+          {item.done ? "✅" : "❌"} {item.title}
         </Text>
         <Text>{new Date(item.createdAt).toLocaleString()}</Text>
       </View>
